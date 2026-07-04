@@ -1,0 +1,55 @@
+nav ul li{
+    list-style: none;
+}
+nav ul{
+    text-decoration: none;
+    display: flex;
+    gap: 16px;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav ul li a{
+    text-decoration: none;
+}
+p{
+    background-color: blue;
+    color: antiquewhite;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: 10px solid black;
+    padding: 10px;
+
+}
+h3{
+    color: blueviolet;
+    font-size: larger;
+}
+div{
+    width: 50%;
+}
+button{
+    background-color:black;
+    color:antiquewhite;
+    border: 10px solid tomato;
+    border-radius: 10px;
+    box-sizing: 10px 10px green;
+}
+span{
+    color: blue;
+}
+#websit{
+    width: 50%;
+}
+section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+img{
+    width: 300px;
+}
+header{
+    padding: 20px 50px;
+}
