@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>inlin element</title>
+    <style>
+        .child{
+            border: 5px solid tomato;
+            gap: 10px;
+            font-size: 2rem;
+            height: 100px;
+            flex-direction: column-reverse;
+        }
+        .container{
+            display: flex;
+            gap: 10px;
+            justify-content: space-around;
+            flex-direction:row-reverse;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="child">child-1</div>
+        <div class="child">child-2</div>
+        <div class="child">child-3</div>
+        <div class="child">child-4</div>
+    </div>
+</body>
+</html>
